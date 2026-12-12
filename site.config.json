@@ -1,0 +1,228 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "slug": "ruanruan-birthday-2026",
+    "occasion": "birthday",
+    "title": "软软 · 生日快乐",
+    "date": "2026-12-12",
+    "dateBadge": "12.12",
+    "milestone": "生日",
+    "badge": "HBD",
+    "tagline": "愿今天的快乐，慢慢长成每一天的光",
+    "backLink": null,
+    "locale": "zh-CN",
+    "storageKey": "moment-stage-ruanruan-birthday-2026"
+  },
+  "recipient": {
+    "name": "软软",
+    "subtitle": "今天的星星都为你亮着",
+    "sender": "我",
+    "avatar": null
+  },
+  "theme": {
+    "preset": "aurora",
+    "music": "musicbox",
+    "fireworks": true,
+    "tokens": {
+      "accent": "#ffc5df",
+      "accent2": "#a9d9ff",
+      "bg": "#120f2d"
+    },
+    "guide": {
+      "type": "origami-cat",
+      "name": "月亮",
+      "customSprites": null
+    }
+  },
+  "economy": {
+    "enabled": true,
+    "mode": "gifted",
+    "currencyName": "星光",
+    "initialBalance": 12,
+    "rewardPerAct": 3
+  },
+  "privacy": {
+    "lettersLock": "none"
+  },
+  "acts": [
+    {
+      "id": "premiere",
+      "type": "premiere",
+      "navLabel": "开场",
+      "guidePose": "wave",
+      "guideHint": "慢一点，先把今天的快乐收好。",
+      "data": {
+        "eyebrow": "12 月 12 日 · 生日特别放映",
+        "headline": "软软，今天的星星都向你亮着",
+        "subheadline": "愿你被温柔接住，也被自己的光照亮。",
+        "coverImage": null,
+        "cta": "拉开星幕",
+        "introLines": [
+          "今天的风很轻，月亮替我把祝福送到你身边。",
+          "愿你走过的每一段路，都有值得回头微笑的风景。",
+          "愿新的一岁，心里有光，身边有爱，天天开心。"
+        ]
+      }
+    },
+    {
+      "id": "timeline",
+      "type": "timeline",
+      "navLabel": "祝福轴",
+      "guidePose": "guide",
+      "data": {
+        "heading": "把温柔留在每一天",
+        "intro": "没有特别隆重的理由，喜欢你这件事本身就值得纪念。",
+        "autoPlayMs": 4200,
+        "eras": [
+          {
+            "year": "今天",
+            "title": "把愿望放在心里",
+            "badge": "生日快乐",
+            "summary": "愿所有小小期待，都在合适的时候慢慢实现。",
+            "cards": [
+              {
+                "title": "第一颗星",
+                "note": "替你收下今天的第一句祝福：愿你开心。"
+              },
+              {
+                "title": "第二颗星",
+                "note": "愿你想吃的都能吃到，想见的人都能见到。"
+              }
+            ]
+          },
+          {
+            "year": "下一站",
+            "title": "去看更多风景",
+            "badge": "自由生长",
+            "summary": "按自己的节奏走，不急着成为任何人的标准答案。",
+            "cards": [
+              {
+                "title": "带上好心情",
+                "note": "路远一点也没关系，沿途会有新的惊喜。"
+              },
+              {
+                "title": "留一盏灯",
+                "note": "累的时候就回来，永远有人愿意听你说话。"
+              }
+            ]
+          },
+          {
+            "year": "每一天",
+            "title": "收好快乐",
+            "badge": "平安顺遂",
+            "summary": "愿普通的日子也有甜味，愿你常常被小事逗笑。",
+            "cards": [
+              {
+                "title": "晴天收藏家",
+                "note": "把阳光、晚风和好消息都装进口袋。"
+              },
+              {
+                "title": "快乐回信",
+                "note": "你发出的善意，都会绕一圈回到你身边。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ritual",
+      "type": "ritual",
+      "navLabel": "许愿",
+      "guidePose": "cheer",
+      "guideHint": "闭上眼睛，给自己留一个愿望。",
+      "data": {
+        "variant": "cake",
+        "heading": "现在，轮到软软许愿",
+        "subtext": "把最想要的快乐，轻轻放进这盏灯里。",
+        "candlesCount": 1,
+        "symbolicCap": 12,
+        "topperLabel": "软软",
+        "defaultFlavor": "strawberry",
+        "completedNote": "灯亮了。愿你说出口和没说出口的愿望，都被温柔记住。"
+      }
+    },
+    {
+      "id": "letters",
+      "type": "letters",
+      "navLabel": "来信",
+      "guidePose": "star",
+      "data": {
+        "heading": "写给软软的一封信",
+        "subtext": "今天只读这一封，也要慢慢读。",
+        "items": [
+          {
+            "id": "birthday-letter",
+            "from": "我",
+            "role": "想让你开心的人",
+            "title": "给软软",
+            "text": "软软，生日快乐。希望你一直保留喜欢小事的能力，也保留重新出发的勇气。开心的时候尽情笑，累的时候好好休息，遇到不顺心的事情就先抱抱自己。愿你被真心对待，被好天气拥抱，被一个个小小的好消息照亮。今天要天天开心，以后的每一天也要。",
+            "photo": null,
+            "audio": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "gifts",
+      "type": "gifts",
+      "navLabel": "心意券",
+      "guidePose": "star",
+      "data": {
+        "heading": "可以拿来用的快乐",
+        "subtext": "想用的时候就兑换，生日愿望没有有效期。",
+        "vouchers": [
+          {
+            "id": "happy-day",
+            "label": "今天",
+            "name": "快乐加倍券",
+            "price": 3,
+            "detail": "今天想吃什么就吃什么，想怎么开心就怎么开心。"
+          },
+          {
+            "id": "company",
+            "label": "随时",
+            "name": "陪伴不缺席券",
+            "price": 3,
+            "detail": "想聊天、散步或发呆的时候，记得叫我。"
+          }
+        ],
+        "finalGift": {
+          "gate": "after-letters",
+          "buttonLabel": "打开一整年的好运",
+          "lockedHint": "先拆开来信，再领取这一份礼物。",
+          "name": "一整年的好心情",
+          "message": "愿好运按时抵达，愿快乐持续营业，愿软软每一次回头，都能看见有人在为你亮灯。"
+        }
+      }
+    },
+    {
+      "id": "finale",
+      "type": "finale",
+      "navLabel": "片尾",
+      "guidePose": "wave",
+      "data": {
+        "heading": "软软，生日快乐",
+        "subline": "愿你今天开心，明天也开心。",
+        "lines": [
+          "愿你所盼皆有回音。",
+          "愿你偶尔偷懒也不内疚。",
+          "愿生活把好消息一件件送到你手里。"
+        ],
+        "staticBlessings": [
+          {
+            "author": "月亮",
+            "message": "愿你每次抬头，都能遇见一盏为你亮着的灯。",
+            "tag": "温柔"
+          },
+          {
+            "author": "星星",
+            "message": "愿你走到哪里，都带着自己的光。",
+            "tag": "闪耀"
+          }
+        ],
+        "closingLine": "今天的祝福先到这里，剩下的快乐留给以后慢慢发生。"
+      }
+    }
+  ]
+}

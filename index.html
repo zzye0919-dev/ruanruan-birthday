@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0b1021">
+  <title>Moment Stage</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1021'/%3E%3Cpath d='M32 10l6.2 14.8L54 26.5 41.8 37l3.7 15.5L32 44.3 18.5 52.5 22.2 37 10 26.5l15.8-1.7z' fill='%23ffcf6b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="modulepreload" href="./stage-3d.js">
+  <link rel="modulepreload" href="./three-0.160.0.min.js">
+  <script defer src="./guides.js"></script>
+  <script defer src="./crypto-lock.js"></script>
+  <script defer src="./effects.js"></script>
+  <script defer src="./blow-detector.js"></script>
+  <script defer src="./cake-geometry.js"></script>
+  <script defer src="./party-cake.js"></script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <canvas id="world-3d" aria-hidden="true" hidden></canvas>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div id="star-trail" aria-hidden="true"></div>
+  <div id="wish-toast" role="status" aria-live="polite" hidden></div>
+  <header class="hud">
+    <div class="identity"><strong id="site-title"></strong><small id="site-badge"></small><a id="back-link" hidden></a></div>
+    <nav id="chapters" aria-label="章节"></nav>
+    <div class="hud-controls">
+      <span id="balance" class="balance" aria-live="polite" hidden></span>
+      <button id="fullscreen" type="button" aria-label="全屏" title="全屏" aria-pressed="false">⛶</button>
+      <button id="music" type="button" aria-label="背景音乐" title="背景音乐" aria-pressed="false">♫</button>
+      <button id="fireworks" type="button" aria-label="烟花" title="烟花" aria-pressed="false">✷</button>
+      <button id="star-wish" type="button" aria-label="收集星愿" title="收集星愿">✦</button>
+      <button id="guide-avatar" type="button" aria-label="向导提示" aria-controls="guide-bubble" aria-expanded="false" hidden></button>
+    </div>
+  </header>
+  <main id="stage" tabindex="-1" aria-label="纪念日舞台"><p role="status">正在点亮舞台…</p></main>
+  <aside class="guide" aria-label="舞台操作">
+    <div id="guide-bubble" class="guide-bubble" hidden>
+      <button id="guide-close" type="button" aria-label="收起提示">×</button>
+      <p id="guide-message" role="status"></p>
+    </div>
+    <div class="stage-actions">
+      <button id="previous" type="button" hidden>上一幕</button>
+      <button id="next" type="button" hidden>下一幕</button>
+    </div>
+  </aside>
+  <dialog id="scene-guide" class="scene-guide" aria-labelledby="scene-title" aria-describedby="scene-narration">
+    <div id="scene-avatar"></div>
+    <h2 id="scene-title"></h2>
+    <p id="scene-narration"></p>
+    <button id="scene-continue" class="primary" type="button"></button>
+    <p class="countdown">3 秒后自动进入</p>
+    <div class="countdown-track" aria-hidden="true"></div>
+  </dialog>
+  <dialog id="blessings-dialog" aria-labelledby="blessings-title">
+    <header class="dialog-head"><h2 id="blessings-title">祝福墙</h2><form method="dialog"><button>关闭</button></form></header>
+    <div id="blessings" class="blessings"></div>
+  </dialog>
+  <dialog id="letter-dialog" aria-labelledby="letter-title">
+    <header class="dialog-head"><h2 id="letter-title"></h2><form method="dialog"><button>合上信笺</button></form></header>
+    <div id="letter-body" class="letter-body" tabindex="0"></div>
+  </dialog>
+</body>
+</html>
